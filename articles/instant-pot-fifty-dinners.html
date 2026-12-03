@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Instant Pot After 50 Dinners | Dot &amp; Dash</title>
+<meta name="description" content="Fifty dinners, two broken assumptions and one genuinely useful feature. An honest look at the multi-cooker a year on.">
+<link rel="canonical" href="https://dotanddash.com/articles/instant-pot-fifty-dinners.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="The Instant Pot After 50 Dinners | Dot &amp; Dash">
+<meta property="og:description" content="Fifty dinners, two broken assumptions and one genuinely useful feature. An honest look at the multi-cooker a year on.">
+<meta property="og:url" content="https://dotanddash.com/articles/instant-pot-fifty-dinners.html">
+<meta property="og:site_name" content="Dot &amp; Dash">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=DM+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<meta name="robots" content="index, follow">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+ --yellow:#F5E000;--yellow-soft:#FFF8B8;--blue:#1B34D8;--blue-soft:#E6E9FF;
+ --pink:#FF5C7A;--pink-soft:#FFE2E8;--mint:#3DDC97;--mint-soft:#D9F7EA;
+ --black:#121212;--paper:#FFFDF6;--white:#FFFFFF;--muted:#5A5A54;
+ --shadow:6px 6px 0 var(--black);--maxw:1200px;
+}
+html{-webkit-font-smoothing:antialiased;scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:var(--paper);color:var(--black);line-height:1.6;overflow-x:hidden}
+h1,h2,h3,h4,.display{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;letter-spacing:-.04em;line-height:1.02}
+.mono{font-family:'Space Mono',monospace}
+a{color:inherit;text-decoration:none}
+.container{max-width:var(--maxw);margin:0 auto;padding:0 28px}
+
+/* running strip */
+.strip{background:var(--yellow);border-bottom:3px solid var(--black);overflow:hidden;white-space:nowrap}
+.strip .track{display:inline-flex;gap:0;padding:8px 0;font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;animation:slide 26s linear infinite}
+.strip .track span{padding:0 22px}
+.strip .track i{font-style:normal;color:var(--blue)}
+@keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* header */
+header{position:sticky;top:0;z-index:90;background:var(--paper);border-bottom:3px solid var(--black)}
+.nav-wrap{height:74px;display:flex;align-items:center;justify-content:space-between;gap:22px}
+.logo{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:26px;letter-spacing:-.05em;display:flex;align-items:center;gap:9px;white-space:nowrap}
+.logo .dot{width:14px;height:14px;border-radius:50%;background:var(--pink);border:2px solid var(--black);flex:none}
+.logo .dash{width:20px;height:6px;background:var(--blue);border:2px solid var(--black);flex:none}
+.logo em{font-style:normal;color:var(--blue)}
+.nav{display:flex;align-items:center;gap:26px}
+.nav a{font-family:'Space Mono',monospace;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;transition:.15s}
+.nav a:hover{color:var(--pink);transform:translateY(-2px)}
+.nav-cta{background:var(--yellow);border:3px solid var(--black);box-shadow:4px 4px 0 var(--black);padding:9px 18px;font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;transition:.15s;white-space:nowrap}
+.nav-cta:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--black)}
+
+/* hero */
+.hero{position:relative;padding:78px 0 92px;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background-image:radial-gradient(var(--black) 1.4px,transparent 1.4px);background-size:22px 22px;opacity:.16;pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:58px;align-items:center;position:relative}
+.tag{display:inline-flex;align-items:center;gap:8px;background:var(--blue);color:#fff;border:3px solid var(--black);box-shadow:4px 4px 0 var(--black);padding:7px 14px;font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.tag b{color:var(--yellow)}
+.hero h1{font-size:clamp(58px,7vw,100px);margin:26px 0 24px}
+.hero h1 em{font-style:normal;color:var(--pink);-webkit-text-stroke:2px var(--black)}
+.hero .lede{font-size:18px;font-weight:500;color:#2E2E2A;max-width:560px;line-height:1.65}
+.btns{display:flex;gap:16px;flex-wrap:wrap;margin-top:32px}
+.btn{display:inline-block;border:3px solid var(--black);box-shadow:5px 5px 0 var(--black);padding:14px 24px;font-family:'Space Mono',monospace;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;transition:.15s}
+.btn:hover{transform:translate(-3px,-3px);box-shadow:8px 8px 0 var(--black)}
+.btn.y{background:var(--yellow)}
+.btn.w{background:var(--white)}
+.hero-note{margin-top:26px;font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.04em;color:var(--muted)}
+
+/* featured */
+.feature{background:var(--blue);border:4px solid var(--black);box-shadow:10px 10px 0 var(--black);position:relative;overflow:hidden;padding:32px;min-height:440px;display:flex;flex-direction:column;transition:.18s}
+.feature:hover{transform:translate(-4px,-4px);box-shadow:14px 14px 0 var(--black)}
+.feature .art{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.feature .ftag{position:relative;z-index:2;align-self:flex-start;background:var(--yellow);border:3px solid var(--black);padding:6px 12px;font-family:'Space Mono',monospace;font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.feature .fbody{position:relative;z-index:2;margin-top:auto}
+.feature h2{font-size:44px;color:#fff;margin:14px 0 12px;max-width:420px}
+.feature p{font-size:14px;font-weight:500;color:rgba(255,255,255,.88);max-width:390px}
+.feature .ffoot{position:relative;z-index:2;display:flex;align-items:end;justify-content:space-between;gap:14px;margin-top:22px;padding-top:16px;border-top:3px solid var(--black)}
+.score{font-family:'Bricolage Grotesque',sans-serif;font-size:40px;line-height:1;color:var(--yellow);-webkit-text-stroke:2px var(--black)}
+.score small{font-family:'Space Mono',monospace;font-size:11px;color:#fff;-webkit-text-stroke:0;margin-left:6px}
+.readlink{font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#fff;border-bottom:3px solid var(--pink);padding-bottom:3px}
+
+/* wave divider */
+.wave{height:44px;overflow:hidden;position:relative;line-height:0}
+.wave svg{width:100%;height:44px;display:block}
+
+/* ticker */
+.ticker{background:var(--black);color:var(--yellow);overflow:hidden;white-space:nowrap}
+.ticker .track{display:inline-flex;padding:12px 0;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:24px;letter-spacing:-.02em;text-transform:uppercase;animation:slide 30s linear infinite}
+.ticker .track span{padding:0 26px}
+.ticker .track i{font-style:normal;color:var(--pink)}
+
+/* sections */
+section{padding:82px 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:38px;flex-wrap:wrap}
+.sec-no{display:inline-block;background:var(--black);color:var(--yellow);font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:6px 11px;margin-bottom:14px}
+.sec-head h2{font-size:clamp(40px,4.6vw,60px)}
+.sec-head p{font-size:15px;font-weight:500;color:var(--muted);max-width:450px;margin-top:10px}
+.slink{font-family:'Space Mono',monospace;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:var(--pink);border:3px solid var(--black);box-shadow:4px 4px 0 var(--black);padding:9px 15px;transition:.15s}
+.slink:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--black)}
+
+/* categories */
+.cats{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.cat{border:3px solid var(--black);box-shadow:6px 6px 0 var(--black);padding:26px 24px;display:block;transition:.16s;min-height:210px}
+.cat:hover{transform:translate(-4px,-4px);box-shadow:10px 10px 0 var(--black)}
+.cat.y{background:var(--yellow)} .cat.b{background:var(--blue)} .cat.p{background:var(--pink)} .cat.m{background:var(--mint)}
+.cat .ico{height:44px;margin-bottom:12px}
+.cat .ico svg{height:44px;width:auto;display:block}
+.cat .n{font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.cat h3{font-size:30px;margin:8px 0;color:var(--black)}
+.cat.b h3,.cat.b p,.cat.b .n{color:#fff}
+.cat p{font-size:13.5px;font-weight:500;line-height:1.5}
+.cat .count{margin-top:16px;font-family:'Space Mono',monospace;font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;border-top:2px solid var(--black);padding-top:10px}
+.cat.b .count{border-color:#fff}
+
+/* posts */
+.posts{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.post{display:flex;flex-direction:column;transition:.16s}
+.post:hover{transform:translateY(-6px)}
+.thumb{height:210px;border:3px solid var(--black);overflow:hidden;display:block;box-shadow:5px 5px 0 var(--black);transition:.16s}
+.post:hover .thumb{box-shadow:8px 8px 0 var(--black)}
+.thumb svg{width:100%;height:100%;display:block}
+.post .meta{display:flex;align-items:center;gap:9px;margin:18px 0 10px;font-family:'Space Mono',monospace;font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;flex-wrap:wrap}
+.chip{border:2px solid var(--black);padding:3px 8px;background:var(--yellow)}
+.chip.b{background:var(--blue-soft)} .chip.p{background:var(--pink-soft)} .chip.m{background:var(--mint-soft)}
+.post h3{font-size:30px;line-height:1.05}
+.post h3 a:hover{color:var(--pink);-webkit-text-stroke:1px var(--black)}
+.post p{font-size:14px;font-weight:500;color:#44443E;margin:12px 0 16px}
+.post .read{margin-top:auto;font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;border-bottom:3px solid var(--pink);align-self:flex-start;padding-bottom:2px}
+
+/* how */
+.how{background:var(--black);color:#fff;position:relative}
+.how:before{content:"";position:absolute;inset:0;background-image:radial-gradient(#333 1.5px,transparent 1.5px);background-size:20px 20px;opacity:.5;pointer-events:none}
+.how .container{position:relative}
+.how .sec-no{background:var(--pink);color:var(--black)}
+.how h2{color:#fff;font-size:clamp(38px,4.2vw,56px)}
+.how .sec-head p{color:#B9B9B2}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:42px}
+.step{background:var(--white);color:var(--black);border:3px solid var(--yellow);box-shadow:6px 6px 0 var(--pink);padding:28px 26px;min-height:190px}
+.step .no{font-family:'Bricolage Grotesque',sans-serif;font-size:52px;line-height:1;color:var(--blue)}
+.step h3{font-size:26px;margin:12px 0 8px}
+.step p{font-size:14px;font-weight:500;color:#4A4A44}
+
+/* subscribe */
+.sub{background:var(--pink);border-top:4px solid var(--black);border-bottom:4px solid var(--black);padding:76px 0}
+.sub-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.sub h2{font-size:clamp(38px,4.4vw,58px)}
+.sub p{font-size:15px;font-weight:600;max-width:440px;margin-top:12px}
+.form{display:flex;border:3px solid var(--black);background:#fff;box-shadow:6px 6px 0 var(--black)}
+.form input{flex:1;min-width:0;border:0;padding:16px 18px;font-family:'DM Sans',sans-serif;font-size:15px;outline:none;background:transparent;color:var(--black)}
+.form button{border:0;border-left:3px solid var(--black);background:var(--yellow);font-family:'Space Mono',monospace;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:0 24px;cursor:pointer;transition:.15s}
+.form button:hover{background:var(--mint)}
+
+/* footer */
+footer{background:var(--black);color:#fff;padding:64px 0 26px}
+.foot-top{display:grid;grid-template-columns:1.5fr repeat(3,1fr);gap:40px;padding-bottom:38px;border-bottom:3px solid #333}
+.foot-brand .logo{color:#fff;font-size:30px}
+.foot-brand .logo em{color:var(--yellow)}
+.foot-brand p{font-size:13.5px;color:#AFAFA8;max-width:300px;margin-top:16px}
+.foot h4{font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--yellow);margin-bottom:16px}
+.foot a{display:block;font-size:13.5px;font-weight:500;color:#C6C6BE;margin-bottom:10px}
+.foot a:hover{color:var(--pink)}
+.copy{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:22px;font-family:'Space Mono',monospace;font-size:11px;color:#8A8A82}
+
+/* article */
+.crumbs{font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.04em;color:var(--muted);padding:24px 0 0}
+.crumbs a:hover{color:var(--pink)}
+.crumbs span{margin:0 8px;color:#9A9A92}
+.article{max-width:830px;margin:0 auto;padding:0 28px 80px}
+.phead{padding:28px 0 28px;border-bottom:3px solid var(--black)}
+.phead h1{font-size:clamp(42px,5.4vw,70px);margin-top:16px}
+.phead .lede{font-size:19px;font-weight:500;color:#33332E;line-height:1.65;margin-top:18px;max-width:700px}
+.pmeta{display:flex;gap:9px;flex-wrap:wrap;align-items:center;margin-top:22px;font-family:'Space Mono',monospace;font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.pmeta .pill{border:2px solid var(--black);padding:5px 10px;background:var(--white)}
+.pmeta .pill.c{background:var(--yellow)}
+.pmeta .dot{width:4px;height:4px;border-radius:50%;background:var(--black)}
+.pbody{padding:32px 0 10px;font-size:17px;line-height:1.82;color:#262620}
+.pbody p{margin-bottom:22px}
+.pbody h2{font-size:34px;margin:44px 0 14px}
+.pbody h3{font-size:25px;margin:30px 0 10px}
+.pbody ul{margin:0 0 24px 22px}
+.pbody li{margin-bottom:9px}
+.pbody a{color:var(--blue);text-decoration:underline;text-underline-offset:3px}
+.quote{background:var(--yellow);border:3px solid var(--black);box-shadow:6px 6px 0 var(--black);padding:24px 26px;margin:32px 0;font-family:'Bricolage Grotesque',sans-serif;font-size:27px;font-weight:700;line-height:1.25;letter-spacing:-.02em}
+.verdict{background:var(--blue);color:#fff;border:4px solid var(--black);box-shadow:8px 8px 0 var(--black);padding:30px 32px;margin:38px 0}
+.verdict h3{font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--yellow);margin-bottom:12px}
+.verdict p{color:#fff;font-size:15.5px;margin:0;line-height:1.7;font-weight:500}
+.related{margin-top:52px;padding-top:34px;border-top:3px solid var(--black)}
+.related h2{font-size:34px;margin-bottom:22px}
+.related .posts{grid-template-columns:repeat(2,1fr)}
+
+@media(max-width:980px){
+ .hero-grid{grid-template-columns:1fr;gap:44px}
+ .feature{min-height:380px}
+ .cats{grid-template-columns:repeat(2,1fr)}
+ .posts{grid-template-columns:repeat(2,1fr)}
+ .foot-top{grid-template-columns:1fr 1fr}
+ .sub-grid{grid-template-columns:1fr;gap:26px}
+ .steps{grid-template-columns:1fr}
+}
+@media(max-width:640px){
+ .nav,.nav-cta{display:none}
+ .hero{padding:54px 0 70px}
+ .hero h1{font-size:54px}
+ .cats,.posts,.foot-top{grid-template-columns:1fr}
+ .related .posts{grid-template-columns:1fr}
+ .form{flex-direction:column}
+ .form button{border-left:0;border-top:3px solid var(--black);padding:14px}
+ .feature h2{font-size:34px}
+}
+</style>
+</head>
+<body>
+<div class="strip"><div class="track">
+<span>Dot &amp; Dash</span><span><i>&#9679;</i> Independent reviews</span><span>No sponsored takes</span><span><i>&#9679;</i> Bought at retail</span>
+<span>Dot &amp; Dash</span><span><i>&#9679;</i> Independent reviews</span><span>No sponsored takes</span><span><i>&#9679;</i> Bought at retail</span>
+</div></div>
+<header>
+  <div class="container nav-wrap">
+    <a class="logo" href="../index.html"><span class="dot"></span>Dot <em>&amp;</em> <span class="dash"></span>Dash</a>
+    <nav class="nav">
+      <a href="../index.html#latest">Latest</a>
+      <a href="../index.html#categories">Categories</a>
+      <a href="../index.html#how">How we test</a>
+      <a href="../about.html">About</a>
+    </nav>
+    <a class="nav-cta" href="../index.html#subscribe">Get the note</a>
+  </div>
+</header>
+
+<div class="container"><div class="crumbs"><a href="../index.html">Home</a><span>/</span><a href="../index.html#categories">Home</a><span>/</span>Test</div></div>
+<article class="article">
+  <div class="phead">
+    <span class="tag">Test &nbsp;<b>&#9679;</b>&nbsp; Home</span>
+    <h1>The Instant Pot After 50 Dinners</h1>
+    <p class="lede">The Instant Pot was bought with scepticism and used fifty times in a year. Some of that scepticism was justified — but not all of it.</p>
+    <div class="pmeta"><span class="pill c">7.9 / 10</span><span class="dot"></span><span class="pill">6 min read</span><span class="dot"></span><span>Bought at retail</span><span class="dot"></span><span>Updated Dec 2026</span></div>
+  </div>
+  <div class="pbody">
+    <div class="thumb" style="height:280px;margin:32px 0 8px"><svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="400" height="250" fill="#F5E000"/><g stroke="#121212" stroke-width="6"><path d="M40 60 h90 v90 h-90 Z" fill="#1B34D8" transform="rotate(-14 85 105)"/><circle cx="270" cy="100" r="58" fill="#FF5C7A"/><path d="M-10 200 Q90 150 190 200 T390 200" fill="none" stroke-width="6"/></g><g fill="#121212"><circle cx="345" cy="205" r="8"/><circle cx="370" cy="180" r="8"/><circle cx="320" cy="180" r="8"/></g></svg></div>
+    <h2>What we thought it would be</h2><p>A gadget that saves twenty minutes and takes up half a cupboard. In practice, the time saving was real for beans, stock and anything braised. For weeknight pasta, the normal hob was faster.</p>
+<h2>The genuinely useful bit</h2><p>Pressure cooking lentils and chickpeas from dry, with no soaking, changed how often we cooked them. The sauté function means one pot from start to finish, which is the actual time saver.</p><ul><li><strong>Use it for:</strong> beans, stock, braises, rice.</li><li><strong>Don't bother:</strong> pasta, quick sautés, anything under ten minutes.</li><li><strong>Cupboard note:</strong> it is big. Measure your space first.</li></ul>
+<h2>Year on</h2><p>It still earns its shelf space, but only because we changed what we cook. If your meals don't involve pulses or stock, this is a very expensive lid.</p>
+    <div class="quote">It didn't make us cook faster. It made us cook things we used to skip.</div>
+    <div class="verdict"><h3>The verdict</h3><p>Buy if you cook beans, stock or braises. If your dinners are mostly quick sautés, save the cupboard space.</p></div>
+    <p><a href="../index.html#latest">&larr; Back to the desk</a></p>
+  </div>
+  <div class="related"><span class="sec-no">Keep reading</span><h2>More from the desk.</h2><div class="posts"><article class="post">
+  <a class="thumb" href="../articles/nike-dunk-low-two-years.html" aria-label="The Nike Dunk Low, Two Years Later"><svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="400" height="250" fill="#F5E000"/><g fill="#121212"><circle cx="26" cy="26" r="4"/><circle cx="62" cy="26" r="4"/><circle cx="98" cy="26" r="4"/><circle cx="134" cy="26" r="4"/><circle cx="26" cy="62" r="4"/><circle cx="62" cy="62" r="4"/><circle cx="98" cy="62" r="4"/><circle cx="134" cy="62" r="4"/></g><circle cx="250" cy="120" r="82" fill="#FF5C7A" stroke="#121212" stroke-width="6"/><path d="M60 210 L140 70 L220 210 Z" fill="#1B34D8" stroke="#121212" stroke-width="6"/><path d="M0 232 Q100 200 200 232 T400 232" fill="none" stroke="#121212" stroke-width="5"/></svg></a>
+  <div class="meta"><span class="chip p">Wear</span><span>6 min read</span></div>
+  <h3><a href="../articles/nike-dunk-low-two-years.html">The Nike Dunk Low, Two Years Later</a></h3>
+  <p>We wore a pair of Dunks twice a week for two years. Here's what the leather, the sole and the hype actually did.</p>
+  <a class="read" href="../articles/nike-dunk-low-two-years.html">Read the test &rarr;</a>
+</article>
+
+<article class="post">
+  <a class="thumb" href="../articles/dyson-v12-detect-slim-review.html" aria-label="Dyson V12: We Could Finally See the Dust"><svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="400" height="250" fill="#1B34D8"/><g fill="none" stroke="#FFFDF6" stroke-width="6"><path d="M-20 80 Q60 30 140 80 T300 80 T460 80"/><path d="M-20 120 Q60 70 140 120 T300 120 T460 120"/></g><circle cx="310" cy="180" r="46" fill="#F5E000" stroke="#121212" stroke-width="6"/><g fill="#121212"><rect x="40" y="160" width="24" height="24" transform="rotate(18 52 172)"/><rect x="84" y="174" width="24" height="24" transform="rotate(-12 96 186)"/></g></svg></a>
+  <div class="meta"><span class="chip y">Home</span><span>8 min read</span></div>
+  <h3><a href="../articles/dyson-v12-detect-slim-review.html">Dyson V12: We Could Finally See the Dust</a></h3>
+  <p>Six weeks with the V12 Detect Slim: the laser, the bin, the battery, and whether the extra money buys a cleaner floor.</p>
+  <a class="read" href="../articles/dyson-v12-detect-slim-review.html">Read the test &rarr;</a>
+</article>
+</div></div>
+</article>
+<footer>
+  <div class="container">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <a class="logo" href="../index.html"><span class="dot"></span>Dot <em>&amp;</em> <span class="dash"></span>Dash</a>
+        <p>A loud little review desk. We buy the thing, use it for weeks, and write down what actually happened — dots and dashes included.</p>
+      </div>
+      <div class="foot"><h4>The edit</h4><a href="../index.html#latest">Latest tests</a><a href="../index.html#categories">Categories</a><a href="../index.html#how">How we test</a></div>
+      <div class="foot"><h4>Categories</h4><a href="../index.html#categories">Wear</a><a href="../index.html#categories">Home</a><a href="../index.html#categories">Gear</a><a href="../index.html#categories">Go</a></div>
+      <div class="foot"><h4>Elsewhere</h4><a href="../about.html">About us</a><a href="../index.html#subscribe">The Sunday note</a><a href="mailto:hello@dotanddash.com">Say hello</a></div>
+    </div>
+    <div class="copy"><span>&copy; 2026 Dot &amp; Dash. Independent by design.</span><span>Made with dots, dashes and a little noise.</span></div>
+  </div>
+</footer>
+</body>
+</html>
